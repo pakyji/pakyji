@@ -10,7 +10,7 @@ I build WhatsApp bots and automation tools. Most of my work is in Node.js, with 
 
 ### [Hope Bot](https://github.com/pakyji/Hope-Bot)
 
-A WhatsApp bot with 243 commands, built to run 24/7 on a small server.
+A WhatsApp bot with 244 commands, built to run 24/7 on a small server.
 
 - Telegram, Discord and PlayStation bridges — messages and media relayed both ways
 - API key auto-sync across bots, with automatic fallback when a key fails or hits its limit
