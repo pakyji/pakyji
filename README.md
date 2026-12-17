@@ -1,91 +1,47 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/pakyji/pakyji/main/assets/paky-banner.svg?t=1" alt="PAKY — Coding · Databases · Automation · Technology" width="100%" />
+  <img src="assets/hope-banner.webp" alt="Hope Bot" width="720" />
 </div>
 
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1500&color=42DDF8,9B5DE5,39FF14&center=true&vCenter=true&width=1000&height=45&lines=PAKY+·+CODING%2C+DATABASES%2C+AUTOMATION%2C+TECHNOLOGY;Exploring+languages%2C+building+Discord+bots%2C+and+automating+everything;Terminal+by+instinct%2C+developer+by+practice&cacheBuster=2"
-    alt="Typing SVG"
-  />
-</div>
+# Hi, I'm Paky
 
-<br>
+I build WhatsApp bots and automation tools. Most of my work is in Node.js, with Python for scripts and backend services. I like tools that run on their own, handle failures without drama, and stay easy to deploy.
+
+## Featured project
+
+### [Hope Bot](https://github.com/pakyji/Hope-Bot)
+
+A WhatsApp bot with 243 commands, built to run 24/7 on a small server.
+
+- Telegram, Discord and PlayStation bridges — messages and media relayed both ways
+- API key auto-sync across bots, with automatic fallback when a key fails or hits its limit
+- Key health checks, auto-test on add, and dead keys removed on their own
+- Anti-delete with secret protection, so private commands are never reposted
+- Plugin system, reminders, song download, stickers, and the usual group tools
+
+**Links:** [Repository](https://github.com/pakyji/Hope-Bot) · [Latest release](https://github.com/pakyji/Hope-Bot/releases/latest) · [Get a session](https://getbotsession.vercel.app/)
+
+### Deploy your own
+
+[![Deploy on Bot-Hosting](https://img.shields.io/badge/Deploy_on-Bot--Hosting-22c55e?style=for-the-badge)](https://bot-hosting.net/?aff=professor)
+
+Use that link and you get **30% off your first payment**. It's my referral link, so it also helps support the project at no extra cost to you.
+
+Prefer a VPS? [This referral link](https://me.solare.cc/r/8cdyt8b8) works too.
+
+## Tech I use
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## Other projects
+
+- **[TrustMeBro](https://github.com/pakyji/TrustMeBro)** — Discord bot with moderation and utility commands
+- **[omniroute](https://github.com/pakyji/omniroute)** — AI gateway that routes requests across providers with fallback
 
 ---
 
-<div align="center">
-
-### ❯ Hey, I'm Paky
-
-Hey, I'm Paky! I'm passionate about **coding**, **technology**, **databases**, and **automation**. I'm exploring different programming languages, building projects, experimenting with **Discord bots**, and continuously learning more about **software development** and **informatics**.
-
-</div>
-
----
-
-<div align="center">
-
-### ❯ Tech Stack
-
-**Programming & Development**
-
-[![JavaScript](https://skillicons.dev/icons?i=javascript&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org/)
-[![Kotlin](https://skillicons.dev/icons?i=kotlin&theme=dark)](https://kotlinlang.org/)
-[![TypeScript](https://skillicons.dev/icons?i=typescript&theme=dark)](https://www.typescriptlang.org/)
-[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://python.org/)
-[![Bash](https://skillicons.dev/icons?i=bash&theme=dark)](https://www.gnu.org/software/bash/)
-[![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com/)
-[![Gradle](https://skillicons.dev/icons?i=gradle&theme=dark)](https://gradle.org/)
-
-**Databases**
-
-[![PostgreSQL](https://skillicons.dev/icons?i=postgres&theme=dark)](https://www.postgresql.org/)
-[![MongoDB](https://skillicons.dev/icons?i=mongodb&theme=dark)](https://www.mongodb.com/)
-[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com/)
-[![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)](https://www.sqlite.org/)
-
-**Automation & Projects**
-
-[![Discord.js](https://skillicons.dev/icons?i=discord&theme=dark)](https://discord.js.org/)
-[![Docker](https://skillicons.dev/icons?i=docker&theme=dark)](https://www.docker.com/)
-[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/)
-
-**Learning & Exploration**
-
-[![Informatics](https://img.shields.io/badge/Informatics-9B5DE5?style=for-the-badge&logo=codeforces&logoColor=white)](https://en.wikipedia.org/wiki/Informatics)
-[![Computer Science](https://img.shields.io/badge/Computer_Science-42DDF8?style=for-the-badge&logo=codeproject&logoColor=white)](https://en.wikipedia.org/wiki/Computer_science)
-[![Software Development](https://img.shields.io/badge/Software_Development-39FF14?style=for-the-badge&logo=githubactions&logoColor=white)](https://en.wikipedia.org/wiki/Software_engineering)
-
-</div>
-
----
-
-<div align="center">
-
-### ❯ Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[The Syndicate](https://github.com/pakyji/The-Syndicate-Discord-Bot-)** | Feature-rich Discord bot with moderation & economy. | ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) |
-| **[TheSuperAgent](https://github.com/pakyji/TheSuperAgent)** | Kotlin-based autonomous agent project. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) |
-| **[OmniRoute](https://github.com/pakyji/omniroute)** | Free AI gateway for multiple LLM providers. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) |
-| **[Open-Jarvis](https://github.com/pakyji/open-jarvis)** | Open-source personal assistant framework. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) |
-
-</div>
-
----
-
-<div align="center">
-
-### ❯ Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-@pakyji-1A1B26?style=for-the-badge&logo=github&logoColor=white&color=9B5DE5)](https://github.com/pakyji)
-
----
-
-**Thanks for stopping by 👋**  
-*Coding · Databases · Automation · Technology*
-
-</div>
+Issues and pull requests are welcome on any of my repos.
