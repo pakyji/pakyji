@@ -28,6 +28,13 @@ Use that link and you get **30% off your first payment**. It's my referral link,
 
 Prefer a VPS? [This referral link](https://me.solare.cc/r/8cdyt8b8) works too.
 
+## Support my work
+
+Hope Bot is free and open source. If you find it useful, you can sponsor
+development and hosting on GitHub — tiers start at $1/month.
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/pakyji)
+
 ## Tech I use
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
